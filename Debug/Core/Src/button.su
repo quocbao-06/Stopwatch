@@ -1,0 +1,2 @@
+../Core/Src/button.c:19:6:getKeyInput	16	static
+../Core/Src/button.c:37:6:button_scan_all	16	static

@@ -1,0 +1,14 @@
+../Core/Src/lcd.c:34:13:LCD_Reset	1
+../Core/Src/lcd.c:40:13:LCD_WriteData16	1
+../Core/Src/lcd.c:50:13:LCD_WriteReg	1
+../Core/Src/lcd.c:61:6:LCD_Init	1
+../Core/Src/lcd.c:85:13:LCD_SetWindow	1
+../Core/Src/lcd.c:102:6:LCD_Fill	2
+../Core/Src/lcd.c:135:16:getFontIndex	11
+../Core/Src/lcd.c:154:6:LCD_DrawChar_Block	9
+../Core/Src/lcd.c:206:6:LCD_DrawText	2
+../Core/Src/lcd.c:218:6:LCD_WriteColor	4
+../Core/Src/lcd.c:253:6:LCD_FillRect	5
+../Core/Src/lcd.c:269:6:LCD_DrawUI_BASE	1
+../Core/Src/lcd.c:276:6:LCD_Show_RUN	1
+../Core/Src/lcd.c:284:6:LCD_Show_LAP	1

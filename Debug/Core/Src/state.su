@@ -1,0 +1,2 @@
+../Core/Src/state.c:28:6:resetData	16	static
+../Core/Src/state.c:44:6:handleState	8	static
